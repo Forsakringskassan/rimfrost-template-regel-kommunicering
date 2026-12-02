@@ -2,6 +2,22 @@
 
 Changelog of rimfrost-template-regel-kommunicering.
 
+## 0.1.0 (2026-12-02)
+
+### Features
+
+-  bump rimfrost-framework-regel-kommunicering to 0.2.0 and rimfrost-framework-regel to 1.7.1 ([bc7a2](https://github.com/Forsakringskassan/rimfrost-template-regel-kommunicering/commit/bc7a22b21f4827d) Ulf Slunga)  
+
+### Bug Fixes
+
+-  Bump rimfrost-framework-regel-kommunicering version to 0.1.4 ([020c2](https://github.com/Forsakringskassan/rimfrost-template-regel-kommunicering/commit/020c21d545f9119) Lars Persson)  
+
+### Dependency updates
+
+- update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel to v1.7.0 ([3669c](https://github.com/Forsakringskassan/rimfrost-template-regel-kommunicering/commit/3669cd8f55ab34f) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([d7ce5](https://github.com/Forsakringskassan/rimfrost-template-regel-kommunicering/commit/d7ce56d45203e05) renovate[bot])  
+## rimfrost-1_3 (2026-11-23)
+
 ## 0.0.4 (2026-11-23)
 
 ### Bug Fixes
